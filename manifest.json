@@ -1,0 +1,1 @@
+{"api_level":4,"author":"烤于的烤鱼","description":"把百度翻译 APPID 和密钥发送到手表上的 Vela Translate","entry":"plugin.wasm","icon":"icon.png","name":"Vela Translate 凭据发送","permissions":["device","interconnect","ui"],"version":"1.0.7","wasi_version":3,"website":"https://github.com/kaoyu555666777/Vela-Translate"}

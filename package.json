@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@bytecodealliance/componentize-js": "^0.22.0"
+  },
+  "name": "vela-translate-credentials",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/build.mjs --package"
+  },
+  "type": "module",
+  "version": "1.0.7"
+}
